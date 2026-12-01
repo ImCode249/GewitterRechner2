@@ -1,2 +1,3 @@
 # GewitterRechner2
-Test
+
+Count the seconds between lightning and thunder, and GewitterRechner2 tells you how far away the storm is. Start the stopwatch when you see a flash, stop it when you hear the thunder, and the app converts the time into a distance using the speed of sound, adjusted for the current temperature. Every measurement is saved with date, place, map snapshot, a storm rating and personal notes, and feeds simple statistics. A companion Apple Watch app lets you measure from your wrist. Built with SwiftUI, Core Data, WeatherKit and StoreKit for iOS and watchOS. Your data stays on your device. See the [privacy policy](docs/privacy.html).

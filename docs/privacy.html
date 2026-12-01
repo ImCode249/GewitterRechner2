@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GewitterRechner2 – Privacy Policy</title>
+<meta name="description" content="Privacy policy of GewitterRechner2, an app that measures the distance of a thunderstorm.">
+<link rel="icon" href="images/app-icon.png">
+<style>
+  :root {
+    --bg: #f6f7fb;
+    --card: #ffffff;
+    --text: #1b1f2a;
+    --muted: #5b6475;
+    --accent: #e0a100;
+    --line: #dfe3ec;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #11141c;
+      --card: #1a1f2b;
+      --text: #eceff6;
+      --muted: #9aa4b8;
+      --accent: #f2b81c;
+      --line: #2b3242;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 0 1rem;
+    background: var(--bg);
+    color: var(--text);
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  .wrap { max-width: 44rem; margin: 0 auto; padding-block: 1.5rem 4rem; }
+  a { color: inherit; text-decoration-color: var(--accent); text-underline-offset: 3px; }
+  .back { display: inline-flex; align-items: center; gap: 0.6rem; text-decoration: none; font-weight: 600; }
+  .back img { width: 2rem; height: 2rem; border-radius: 0.5rem; }
+  h1 { font-size: 2rem; line-height: 1.2; margin: 1.5rem 0 0.25rem; }
+  h2 { font-size: 1.2rem; margin: 2rem 0 0.4rem; }
+  .meta { color: var(--muted); font-size: 0.9rem; margin: 0; }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 0.9rem;
+    padding: 0.5rem 1.5rem 1.5rem;
+    margin-top: 1.25rem;
+  }
+  .summary { border-left: 4px solid var(--accent); padding: 0.1rem 0 0.1rem 1rem; margin: 1.25rem 0 0; }
+  table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+  th, td { text-align: left; vertical-align: top; padding: 0.55rem 0.5rem; border-bottom: 1px solid var(--line); }
+  th { color: var(--muted); font-weight: 600; }
+  .scroll { overflow-x: auto; }
+  footer { margin-top: 2rem; color: var(--muted); font-size: 0.9rem; text-align: center; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<a class="back" href="index.html"><img src="images/app-icon.png" alt="" width="256" height="256">GewitterRechner2</a>
+
+<h1>Privacy Policy</h1>
+<p class="meta">Last updated: 1 December 2026</p>
+
+<div class="summary">
+  <strong>In short:</strong> GewitterRechner2 has no account, no advertising, no analytics and no tracking. The developer runs no server that receives your data. Your measurements are stored only on your device. A few features send data directly to Apple or Wikipedia, as described below.
+</div>
+
+<div class="card">
+
+  <h2>Data stored on your device</h2>
+  <p>When you save a measurement, the app stores it in a local database on your iPhone:</p>
+  <ul>
+    <li>the duration between lightning and thunder and the calculated distance,</li>
+    <li>date and time,</li>
+    <li>your coordinates and the place name at that moment,</li>
+    <li>a map snapshot of that place,</li>
+    <li>your optional storm rating and note, and whether the measurement came from the Apple Watch.</li>
+  </ul>
+  <p>This data never leaves your device through the app. You can delete single measurements or all of them in the app, and uninstalling the app removes everything. If you use iCloud or computer backups, Apple may include the app's data in your device backup, which is governed by your Apple settings and Apple's privacy policy.</p>
+
+  <h2>Location</h2>
+  <p>The app asks for your location while you are using it. It uses it to show you on the map, to look up the place name and to save where you measured. You can switch location access off at any time in <em>Settings → Privacy &amp; Security → Location Services</em>. Without location access, the stopwatch and distance calculation still work.</p>
+
+  <h2>Services that receive data</h2>
+  <p>The following requests are made by the app directly to the provider. The developer does not see them.</p>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>Service</th><th>Purpose</th><th>Data sent</th></tr></thead>
+    <tbody>
+      <tr>
+        <td>Apple Maps and Core Location geocoding</td>
+        <td>Convert your coordinates into a place name; draw maps and map snapshots.</td>
+        <td>Coordinates (to Apple)</td>
+      </tr>
+      <tr>
+        <td>Apple WeatherKit</td>
+        <td>Read the current temperature to make the speed of sound, and so the distance, more accurate. If unavailable, a default temperature is used.</td>
+        <td>Coordinates (to Apple)</td>
+      </tr>
+      <tr>
+        <td>Wikipedia (Wikimedia Foundation)</td>
+        <td>Show interesting places near you in the result sheet.</td>
+        <td>Coordinates and your IP address (to en.wikipedia.org)</td>
+      </tr>
+      <tr>
+        <td>In-app web pages (Wikipedia, WetterOnline)</td>
+        <td>Only when you tap a link in the information screen to read about thunderstorms.</td>
+        <td>Whatever a normal website visit sends, such as your IP address. The sites' own privacy policies apply, and they may use cookies.</td>
+      </tr>
+    </tbody>
+  </table>
+  </div>
+  <p>Apple's use of data is described in the <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a>, and Wikimedia's in the <a href="https://foundation.wikimedia.org/wiki/Policy:Privacy_policy">Wikimedia Privacy Policy</a>.</p>
+
+  <h2>Apple Watch</h2>
+  <p>The Watch app uses your location to show a map and sends finished measurements to the iPhone app over Apple's Watch connection between your own devices. No other party is involved.</p>
+
+  <h2>Tips (in-app purchases)</h2>
+  <p>The app offers optional tips through the App Store. Payments are handled entirely by Apple. The developer receives no payment details and no personal data about you, only anonymous sales figures that Apple provides.</p>
+
+  <h2>Children</h2>
+  <p>The app is not directed at children and collects no personal data from anyone.</p>
+
+  <h2>Your rights</h2>
+  <p>Because the developer does not collect or store personal data about you, there is nothing to access, correct or erase on the developer's side. You control all data on your device and can delete it in the app at any time. For data held by the providers listed above, contact the respective provider.</p>
+
+  <h2>Changes</h2>
+  <p>If the app's data handling changes, this page will be updated and the date above will change.</p>
+
+</div>
+
+<footer><a href="index.html">Back to GewitterRechner2</a></footer>
+
+</div>
+</body>
+</html>
